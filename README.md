@@ -1,21 +1,27 @@
 ### BASELINE INFERENCE
+```
 python batch_baseline_inference.py \
     --kitti-root data/kitti/2011_09_26 \
     --config configs/3dssd/3dssd_4x4_kitti-3d-car.py \
     --checkpoint configs/3dssd/3dssd_4x4_kitti-3d-car_20210818_203828-b89c8fc4.pth \
     --out-dir baseline_results --overwrite
+```
 
-## WARM D-FPS INFERENCE
+### WARM D-FPS INFERENCE
+```
 python warm_baseline_inference.py \
     --kitti-root data/kitti/2011_09_26 \
     --config configs/3dssd/3dssd_4x4_kitti-3d-car.py \
     --checkpoint configs/3dssd/3dssd_4x4_kitti-3d-car_20210818_203828-b89c8fc4.pth \
     --out-dir warm_results --overwrite
+```
 
-## COMPARE RESULT COMMAND
+### COMPARE RESULT COMMAND
+```
 python compare_results.py --baseline-dir baseline_results --warm-dir warm_results
+```
 
-## CURRENT OUTPUT OF THE "COMPARE RESULT" COMMAND
+### CURRENT OUTPUT OF THE "COMPARE RESULT" COMMAND
 ```
 Common frames: 2154 (baseline-only: 0, warm-only: 0)
 
